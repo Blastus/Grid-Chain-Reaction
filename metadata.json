@@ -1,0 +1,6 @@
+{
+  "name": "Grid Chain Reaction",
+  "description": "An interactive chain reaction grid game for 2 to 6 players, featuring expanding colors, explosive cell splits, and cascading chain dynamics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
